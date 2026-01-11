@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+NZ+Guides&display=swap');
+body
+{
+    margin: 0px;
+    background-color: #ebf1fd;
+    padding: 0px;
+    font-family: "Open Sans", sans-serif;
+}
+
+.container
+{
+    padding: 0px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    background-color: white;
+    margin: 80px 150px 0px 150px ;
+    height: 600px;
+} 
+
+nav
+{
+    padding: 10px 120px;
+    height: 50px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.164) ;
+}
+
+nav h1
+{
+    float: left;
+    font-size: 16px;
+}
+
+nav ul  
+{
+    float: right;
+    display: flex;
+    list-style: none;
+}
+
+nav ul li
+{
+    margin-left: 40px;
+}
+
+nav ul li a
+{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover
+{
+    border-bottom: 2px solid blue;
+}
+
+section
+{
+    display: flex;
+    height: 470px;
+}
+
+section div
+{ 
+    padding-top: 30PX;
+    padding-right: 300PX;
+    font-size: 25px;
+    margin-left: 100PX;
+    margin-right: 0PX;
+}
+
+section img
+{
+    width: 300px;
+    height: 320px;
+    margin-top: 100PX;
+    border-radius: 150PX 50PX 100PX 100PX;
+}
+
+button
+{
+    padding: 10px;
+    width: 130px;
+    border-radius: 10px;
+    background-color: rgb(57, 57, 248);
+    color: white;
+}
+
+footer
+{
+    margin-left: 80px;
+}
+
+footer a
+{
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+
+
+
